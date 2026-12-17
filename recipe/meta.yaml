@@ -3,7 +3,7 @@
 
 package:
   name: r-directlabels
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 544cc5f4fb46cc7ad12bc0b5fb85c49d6977503e0025b60a3bb4cd15f4fb4e50
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
